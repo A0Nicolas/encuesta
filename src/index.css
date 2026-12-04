@@ -45,6 +45,12 @@ body {
   color: var(--muted);
 }
 
+.app-header .answered {
+  margin-top: 8px;
+  font-weight: 600;
+  color: var(--accent);
+}
+
 main {
   flex: 1;
   display: flex;
