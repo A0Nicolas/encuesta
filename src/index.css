@@ -115,8 +115,9 @@ button:focus-visible {
   margin: 0 0 16px;
 }
 
-.question-card:last-child {
-  margin-bottom: 0;
+.survey-actions {
+  display: flex;
+  justify-content: flex-end;
 }
 
 .question-card legend {
@@ -151,6 +152,11 @@ button {
   background: var(--accent);
   color: var(--accent-text);
   cursor: pointer;
+}
+
+button:disabled {
+  background: #9aa3b2;
+  cursor: not-allowed;
 }
 
 .app-footer {
