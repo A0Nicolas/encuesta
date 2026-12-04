@@ -1,5 +1,7 @@
+import { useId } from "react";
+
 const TextAnswer = ({ questionId, value, onAnswer }) => {
-  const textareaId = `question-${questionId}-answer`;
+  const textareaId = useId();
 
   return (
     <div className="field">

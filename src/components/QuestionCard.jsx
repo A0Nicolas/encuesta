@@ -1,7 +1,9 @@
+import { useId } from "react";
+
 const formatProgress = (number, total) => `Pregunta ${number} de ${total}`;
 
 const QuestionCard = ({ question, number, total, children }) => {
-  const progressId = `question-${question.id}-progress`;
+  const progressId = useId();
 
   return (
     <fieldset className="question-card" aria-describedby={progressId}>

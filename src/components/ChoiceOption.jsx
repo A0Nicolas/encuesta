@@ -1,5 +1,7 @@
+import { useId } from "react";
+
 const ChoiceOption = ({ questionId, option, checked, onAnswer }) => {
-  const inputId = `question-${questionId}-${option.value}`;
+  const inputId = useId();
 
   return (
     <div className="choice">
